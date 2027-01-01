@@ -25,7 +25,7 @@ from backend.database import get_db
 from backend.email_service import is_valid_email, send_email
 from backend.models import ChatMember, ChatRoom, Department, User, UserPreference
 from backend.notifications import create_notification
-from backend.sms import send_sms
+
 
 router = APIRouter(prefix="/api", tags=["Employees"])
 
