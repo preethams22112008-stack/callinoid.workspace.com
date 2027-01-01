@@ -22,7 +22,7 @@ from backend.models import (
     UserPreference,
 )
 from backend.email_service import is_valid_email, send_email
-from backend.sms import send_sms
+
 
 router = APIRouter(prefix="/api/auth", tags=["Authentication"])
 pwd_context = CryptContext(schemes=["bcrypt"], deprecated="auto")
