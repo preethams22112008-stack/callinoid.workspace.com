@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="batman">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CALLINOID — Company Workspace</title>
+  <link rel="icon" type="image/png" href="assets/icons/callinoid-icon.png" />
+  <link rel="stylesheet" href="css/themes.css?v=2" />
+  <link rel="stylesheet" href="css/style.css?v=2" />
+  <link rel="stylesheet" href="css/responsive.css?v=2" />
+</head>
+<body>
+  <div id="bg-layer"></div>
+  <div id="bg-overlay"></div>
+
+  <div class="app-wrap">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <img src="assets/icons/callinoid-icon.png" alt="CALLINOID" width="38" height="38" class="brand-icon-img" style="width:38px;height:38px;object-fit:contain;border-radius:8px;flex-shrink:0;" />
+        <div>
+          <div class="brand-title">CALLINOID</div>
+          <div class="brand-sub">Dualforce Powertrain</div>
+        </div>
+      </div>
+
+      <nav class="nav-list" id="nav-list"></nav>
+
+      <div class="user-box">
+        <div class="name" id="sidebar-user-name">Loading...</div>
+        <div class="meta" id="sidebar-user-meta"></div>
+        <button class="btn btn-secondary btn-sm" id="btn-logout" style="width:100%;">Sign Out</button>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <div class="row-gap">
+          <button class="mobile-toggle" id="btn-menu" type="button">Menu</button>
+          <div>
+            <h1 id="page-title">Overview</h1>
+            <div class="sub" id="page-sub">CALLINOID private company workspace</div>
+          </div>
+        </div>
+        <div class="row-gap">
+          <span class="pill pill-accent" id="role-pill">USER</span>
+          <button class="btn btn-secondary btn-sm" id="btn-theme-shortcut" type="button">Theme Studio</button>
+        </div>
+      </header>
+
+      <main class="content">
+        <div id="global-alert" class="hidden"></div>
+        <div id="view-root"></div>
+      </main>
+    </div>
+  </div>
+
+  <script src="js/config.js?v=1"></script>
+  <script src="js/auth.js?v=2"></script>
+  <script src="js/dashboard.js"></script>
+  <script src="js/accounts.js"></script>
+  <script src="js/datasets_charts.js"></script>
+  <script src="js/employees.js?v=3"></script>
+  <script src="js/files.js"></script>
+  <script src="js/tasks.js"></script>
+  <script src="js/chat.js"></script>
+  <script src="js/notifications.js"></script>
+  <script src="js/settings.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

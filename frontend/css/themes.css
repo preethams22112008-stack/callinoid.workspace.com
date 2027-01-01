@@ -1,0 +1,90 @@
+/* ── Theme Studio Definitions ──────────────────────────────────────── */
+:root,
+[data-theme="batman"] {
+  --bg-base: #07080c;
+  --bg-panel: rgba(14, 16, 22, 0.88);
+  --bg-card: rgba(20, 23, 30, 0.90);
+  --bg-input: rgba(8, 10, 14, 0.92);
+  --border: rgba(148, 163, 184, 0.16);
+  --border-accent: rgba(245, 197, 66, 0.42);
+  --text-main: #f3f4f6;
+  --text-muted: #9ca3af;
+  --accent: #f5c542;
+  --accent-2: #d4a017;
+  --accent-text: #090a0d;
+  --danger: #ef4444;
+  --success: #22c55e;
+  --blur-amount: 8px;
+  --radius: 10px;
+}
+
+[data-theme="liquid_glass"] {
+  --bg-base: #0a1424;
+  --bg-panel: rgba(255, 255, 255, 0.08);
+  --bg-card: rgba(255, 255, 255, 0.11);
+  --bg-input: rgba(15, 23, 42, 0.42);
+  --border: rgba(255, 255, 255, 0.22);
+  --border-accent: rgba(125, 211, 252, 0.55);
+  --text-main: #f8fafc;
+  --text-muted: #cbd5e1;
+  --accent: #7dd3fc;
+  --accent-2: #e2e8f0;
+  --accent-text: #082f49;
+  --danger: #fb7185;
+  --success: #34d399;
+  --blur-amount: 20px;
+  --radius: 18px;
+}
+
+[data-theme="cyberpunk"] {
+  --bg-base: #06030f;
+  --bg-panel: rgba(18, 8, 34, 0.86);
+  --bg-card: rgba(24, 11, 44, 0.88);
+  --bg-input: rgba(10, 4, 20, 0.92);
+  --border: rgba(168, 85, 247, 0.28);
+  --border-accent: rgba(6, 182, 212, 0.65);
+  --text-main: #f5f3ff;
+  --text-muted: #c4b5fd;
+  --accent: #06b6d4;
+  --accent-2: #ec4899;
+  --accent-text: #05020d;
+  --danger: #f43f5e;
+  --success: #2dd4bf;
+  --blur-amount: 12px;
+  --radius: 10px;
+}
+
+[data-theme="minimal"] {
+  --bg-base: #0f0f10;
+  --bg-panel: #161618;
+  --bg-card: #1c1c1f;
+  --bg-input: #0b0b0c;
+  --border: #2c2c30;
+  --border-accent: #e5e5e5;
+  --text-main: #f4f4f5;
+  --text-muted: #a1a1aa;
+  --accent: #ffffff;
+  --accent-2: #d4d4d8;
+  --accent-text: #09090b;
+  --danger: #ef4444;
+  --success: #22c55e;
+  --blur-amount: 0px;
+  --radius: 8px;
+}
+
+/* Mandatory Low Performance Mode */
+body.low-perf {
+  --blur-amount: 0px !important;
+}
+body.low-perf *,
+body.low-perf *::before,
+body.low-perf *::after {
+  animation: none !important;
+  transition: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  box-shadow: none !important;
+}
+body.low-perf #bg-layer {
+  filter: none !important;
+}

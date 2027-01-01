@@ -1,0 +1,15 @@
+# CALLINOID Self-Hosted Requirements
+# Compatible with Python 3.8+ (Windows 7 last official Python) AND Python 3.10–3.12+
+# For Windows 7 (2 GB RAM), install with: pip install -r requirements.txt
+
+fastapi>=0.95.0,<0.116.0
+uvicorn>=0.20.0,<0.33.0
+sqlalchemy>=1.4.50,<2.1.0
+python-multipart>=0.0.6
+passlib[bcrypt]>=1.7.4
+bcrypt>=3.2.0,<4.3.0
+python-jose[cryptography]>=3.3.0
+websockets>=10.4
+requests>=2.28.0
+python-dotenv>=0.21.0
+psutil>=5.9.0

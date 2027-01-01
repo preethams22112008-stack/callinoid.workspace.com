@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="batman">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CALLINOID — Sign In</title>
+  <link rel="icon" type="image/png" href="assets/icons/callinoid-icon.png" />
+  <link rel="stylesheet" href="css/themes.css?v=2" />
+  <link rel="stylesheet" href="css/style.css?v=2" />
+  <link rel="stylesheet" href="css/responsive.css?v=2" />
+</head>
+<body>
+  <div id="bg-layer" style="background-image:url('assets/wallpapers/gotham.svg')"></div>
+  <div id="bg-overlay"></div>
+
+  <div class="login-page">
+    <div class="login-card">
+      <div class="brand-hero" style="display:flex;justify-content:center;margin-bottom:18px;padding:10px 14px;border-radius:12px;background:rgba(255,255,255,0.94);">
+        <img src="assets/icons/callinoid-logo.png" alt="CALLINOID — Dualforce Powertrain" class="brand-logo-img" style="width:100%;max-width:260px;height:auto;display:block;object-fit:contain;" />
+      </div>
+
+      <h2 id="auth-heading" style="font-size:20px;margin-bottom:6px;">Sign In</h2>
+      <p id="auth-sub" style="font-size:12px;color:var(--text-muted);margin-bottom:18px;">
+        Access the private company server.
+      </p>
+
+      <div id="auth-alert" class="hidden"></div>
+
+      <!-- Initial Setup Form (only shown when no admin exists) -->
+      <form id="setup-form" class="hidden" style="display:flex;flex-direction:column;gap:12px;">
+        <div>
+          <label class="field-label">Administrator Full Name</label>
+          <input class="input" id="setup-name" required placeholder="Your full name" />
+        </div>
+        <div>
+          <label class="field-label">Company Email ID</label>
+          <input class="input" id="setup-email" type="email" required placeholder="admin@callinoid.com" />
+        </div>
+        <div>
+          <label class="field-label">Mobile Number (for SMS alerts)</label>
+          <input class="input" id="setup-mobile" placeholder="+919876543210" />
+        </div>
+        <div>
+          <label class="field-label">Strong Password (min 8 chars)</label>
+          <input class="input" id="setup-password" type="password" required minlength="8" placeholder="Create password" />
+        </div>
+        <button class="btn btn-primary" type="submit" style="width:100%;margin-top:4px;">Create Administrator Account</button>
+      </form>
+
+      <!-- Login Form -->
+      <form id="login-form" style="display:flex;flex-direction:column;gap:12px;">
+        <div>
+          <label class="field-label">Company Email ID</label>
+          <input class="input" id="login-email" type="email" required placeholder="name@callinoid.com" />
+        </div>
+        <div>
+          <label class="field-label">Password</label>
+          <input class="input" id="login-password" type="password" required placeholder="Enter password" />
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;font-size:12px;">
+          <label style="display:flex;align-items:center;gap:6px;color:var(--text-muted);cursor:pointer;">
+            <input type="checkbox" id="login-remember" /> Remember login
+          </label>
+          <a href="#" id="link-forgot" style="color:var(--accent);text-decoration:none;">Forgot password?</a>
+        </div>
+        <button class="btn btn-primary" type="submit" style="width:100%;margin-top:4px;">Sign In</button>
+      </form>
+
+      <!-- Forgot Password Form -->
+      <form id="forgot-form" class="hidden" style="display:flex;flex-direction:column;gap:12px;">
+        <div>
+          <label class="field-label">Company Email ID</label>
+          <input class="input" id="forgot-email" type="email" required placeholder="name@callinoid.com" />
+        </div>
+        <button class="btn btn-primary" type="submit" style="width:100%;">Request Reset OTP</button>
+        <button class="btn btn-secondary" type="button" id="btn-back-login-1" style="width:100%;">Back to Login</button>
+      </form>
+
+      <!-- Reset Password Form -->
+      <form id="reset-form" class="hidden" style="display:flex;flex-direction:column;gap:12px;">
+        <div>
+          <label class="field-label">Reset Token (from Email / Admin)</label>
+          <input class="input" id="reset-token" required placeholder="Paste reset token" />
+        </div>
+        <div>
+          <label class="field-label">New Password</label>
+          <input class="input" id="reset-password" type="password" required minlength="8" placeholder="Minimum 8 chars" />
+        </div>
+        <div>
+          <label class="field-label">Confirm New Password</label>
+          <input class="input" id="reset-confirm" type="password" required minlength="8" placeholder="Re-enter password" />
+        </div>
+        <button class="btn btn-primary" type="submit" style="width:100%;">Reset Password</button>
+        <button class="btn btn-secondary" type="button" id="btn-back-login-2" style="width:100%;">Back to Login</button>
+      </form>
+
+      <!-- Account Activation Form -->
+      <form id="activate-form" class="hidden" style="display:flex;flex-direction:column;gap:12px;">
+        <div>
+          <label class="field-label">Activation Token (from Email / Admin)</label>
+          <input class="input" id="act-token" required placeholder="Paste activation token" />
+        </div>
+        <div>
+          <label class="field-label">Create Password</label>
+          <input class="input" id="act-password" type="password" required minlength="8" placeholder="Minimum 8 chars" />
+        </div>
+        <div>
+          <label class="field-label">Confirm Password</label>
+          <input class="input" id="act-confirm" type="password" required minlength="8" placeholder="Re-enter password" />
+        </div>
+        <button class="btn btn-primary" type="submit" style="width:100%;">Activate My Account</button>
+        <button class="btn btn-secondary" type="button" id="btn-back-login-3" style="width:100%;">Back to Login</button>
+      </form>
+      <div style="text-align:center;margin-top:14px;font-size:12px;">
+        <a href="#" id="link-activate" style="color:var(--text-muted);text-decoration:none;">Have an activation token? Activate Account</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/config.js?v=1"></script>
+  <script src="js/auth.js?v=2"></script>
+</body>
+</html>

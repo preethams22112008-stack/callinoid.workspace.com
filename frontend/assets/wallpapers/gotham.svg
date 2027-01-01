@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#050609"/>
+      <stop offset="55%" stop-color="#0c1018"/>
+      <stop offset="100%" stop-color="#17191f"/>
+    </linearGradient>
+    <radialGradient id="mist" cx="50%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#f5c542" stop-opacity="0.14"/>
+      <stop offset="45%" stop-color="#9ca3af" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <ellipse cx="800" cy="210" rx="680" ry="300" fill="url(#mist)"/>
+  <!-- Original gothic-industrial skyline silhouettes -->
+  <path fill="#0a0c10" d="M0 900V620h70v-80h55v80h35V490h40v-60h25v60h35v190h45V560h60v-120h30v120h30v140h50V440h75v-90h30v-50h20v50h30v90h55v220h45V520h85v-80h35v80h40v180h50V400h70v-110h30v110h55v240h40V510h80v-70h45v70h45v150h55V470h70v-55h35v55h50v430z"/>
+  <path fill="#050608" d="M0 900V690h95v-60h65v60h50V570h80v-45h40v45h45v140h60V600h90v-70h50v70h55v160h70V540h95v-65h35v65h50v190h65V585h100v-55h45v55h65v145h85V610h110v290z"/>
+  <!-- Subtle illuminated windows -->
+  <g fill="#f5c542" opacity="0.28">
+    <rect x="195" y="520" width="6" height="8"/><rect x="210" y="520" width="6" height="8"/>
+    <rect x="195" y="545" width="6" height="8"/><rect x="520" y="470" width="7" height="10"/>
+    <rect x="540" y="470" width="7" height="10"/><rect x="560" y="470" width="7" height="10"/>
+    <rect x="520" y="505" width="7" height="10"/><rect x="960" y="445" width="6" height="9"/>
+    <rect x="980" y="445" width="6" height="9"/><rect x="1000" y="445" width="6" height="9"/>
+    <rect x="1310" y="510" width="6" height="9"/><rect x="1330" y="535" width="6" height="9"/>
+  </g>
+</svg>
