@@ -234,7 +234,7 @@
         }),
       });
       setToken(res.access_token, true);
-      window.location.href = "/";
+      window.location.href = "index.html";
     } catch (err) {
       showAlert(err.message, "err");
     }
@@ -253,7 +253,7 @@
         }),
       });
       setToken(res.access_token, remember);
-      window.location.href = "/";
+      window.location.href = "index.html";
     } catch (err) {
       showAlert(err.message, "err");
     }
